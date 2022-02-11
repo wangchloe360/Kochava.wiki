@@ -15,6 +15,7 @@ AND i.network_name = "AppLovin - Android")
 
 SELECT *
 FROM CTE
+![query_result_1](https://user-images.githubusercontent.com/98908979/153651521-d4ce8cd3-845b-451c-a8f9-f75a0288d40f.png)
+
 WHERE install_country_code <> imp_country_code
-ORDER BY date!
-[](C:\Users\Shan Jiang.DESKTOP-5SFOS1E\Downloads\Shan_R_Project\KO_Analysis_12.7.2021\screenshot)
+ORDER BY date![](C:\Users\Shan Jiang.DESKTOP-5SFOS1E\Downloads\Shan_R_Project\KO_Analysis_12.7.2021\screenshot)
